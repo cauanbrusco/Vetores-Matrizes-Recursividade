@@ -41,43 +41,43 @@ public static class Menu
             switch (opcao)
             {
                 case 1:
-                    Atividades.Questao1();
+                    activities.Questao1();
                     break;
 
                 case 2:
-                    Atividades.Questao2();
+                    activities.Questao2();
                     break;
 
                 case 3:
-                    Atividades.Questao3();
+                    activities.Questao3();
                     break;
 
                 case 4:
-                    Atividades.Questao4();
+                    activities.Questao4();
                     break;
 
                 case 5:
-                    Atividades.Questao5();
+                    activities.Questao5();
                     break;
 
                 case 6:
-                    Atividades.Questao6();
+                    activities.Questao6();
                     break;
 
                 case 7:
-                    Atividades.Questao7();
+                    activities.Questao7();
                     break;
 
                 case 8:
-                    Atividades.Questao8();
+                    activities.Questao8();
                     break;
 
                 case 9:
-                    Atividades.Questao9();
+                    activities.Questao9();
                     break;
 
                 case 10:
-                    Atividades.Questao10();
+                    activities.Questao10();
                     break;
 
                 case 0:

@@ -1,9 +1,9 @@
 ﻿using System;
 
-public class program
+public class Program
 {
-    public static void main(string[] args)
+    public static void Main(string[] args)
     {
-        menu.exibir();
+        Menu.Exibir();
     }
 }   
