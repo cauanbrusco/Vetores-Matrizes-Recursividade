@@ -13,11 +13,24 @@ for (int i = 0; i < nomeAlunos.Length; i++)
 }        
 public static void Questao2()
 {
-    
+    double[] numeros = new double[5];
+    double soma = 0;
+
+    Console.WriteLine("informe nota dos alunos:");
+    for (int i = 0; i < numeros.Length; i++)
+    {
+        Console.Write($"Aluno {i + 1}: ");
+        numeros[i] = double.Parse(Console.ReadLine());
+        soma += numeros[i];
+    }
+
+    double media = soma / numeros.Length;
+    Console.WriteLine($"Média dos alunos: {media:F2}");
 }
+
 public static void Questao3()
 {
-    
+
 }
 public static void Questao4()
 {
